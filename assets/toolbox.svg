@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 298" width="1200" height="298" role="img" aria-label="Toolbox: Languages: C#, .NET, TypeScript, Python, Go; Cloud &amp; Platform: Azure, Kubernetes, Docker, Linux, Git; Backend &amp; Data: Node.js, FastAPI, GraphQL, PostgreSQL, MongoDB; Ai Engineering: GitHub Copilot, Spec Kit, MCP, Microsoft Foundry, AI agents">
+  <title>Toolbox: Languages: C#, .NET, TypeScript, Python, Go; Cloud &amp; Platform: Azure, Kubernetes, Docker, Linux, Git; Backend &amp; Data: Node.js, FastAPI, GraphQL, PostgreSQL, MongoDB; Ai Engineering: GitHub Copilot, Spec Kit, MCP, Microsoft Foundry, AI agents</title>
+  <defs>
+    <linearGradient id="tri" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3FF33"/><stop offset="0.55" stop-color="#0EA5E9"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3FF33"/><stop offset="0.5" stop-color="#0EA5E9" stop-opacity="0.6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="296.5" rx="14" fill="#0F0F10" stroke="#1D1D20" stroke-width="1.5"/>
+  <text x="32" y="57" fill="#A2A2A9" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" text-anchor="start" >LANGUAGES</text>
+  <rect x="250" y="30" width="75" height="42" rx="21" fill="#A179DC" fill-opacity="0.10" stroke="#A179DC" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="272" cy="51" r="6" fill="#A179DC"/>
+  <text x="288" y="57" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >C#</text>
+  <rect x="338.6" y="30" width="95" height="42" rx="21" fill="#7C5CFF" fill-opacity="0.10" stroke="#7C5CFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="360.6" cy="51" r="6" fill="#7C5CFF"/>
+  <text x="376.6" y="57" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >.NET</text>
+  <rect x="447.8" y="30" width="157" height="42" rx="21" fill="#3178C6" fill-opacity="0.10" stroke="#3178C6" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="469.8" cy="51" r="6" fill="#3178C6"/>
+  <text x="485.8" y="57" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >TypeScript</text>
+  <rect x="618.8" y="30" width="116" height="42" rx="21" fill="#FFD43B" fill-opacity="0.10" stroke="#FFD43B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="640.8" cy="51" r="6" fill="#FFD43B"/>
+  <text x="656.8" y="57" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Python</text>
+  <rect x="748.5999999999999" y="30" width="75" height="42" rx="21" fill="#00ADD8" fill-opacity="0.10" stroke="#00ADD8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="770.5999999999999" cy="51" r="6" fill="#00ADD8"/>
+  <text x="786.5999999999999" y="57" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Go</text>
+  <text x="32" y="119" fill="#A2A2A9" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" text-anchor="start" >CLOUD &amp; PLATFORM</text>
+  <rect x="32" y="82" width="1136" height="1" fill="#1D1D20"/>
+  <rect x="250" y="92" width="106" height="42" rx="21" fill="#0078D4" fill-opacity="0.10" stroke="#0078D4" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="272" cy="113" r="6" fill="#0078D4"/>
+  <text x="288" y="119" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Azure</text>
+  <rect x="369.5" y="92" width="157" height="42" rx="21" fill="#5B8DEF" fill-opacity="0.10" stroke="#5B8DEF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="391.5" cy="113" r="6" fill="#5B8DEF"/>
+  <text x="407.5" y="119" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Kubernetes</text>
+  <rect x="540.5" y="92" width="116" height="42" rx="21" fill="#2496ED" fill-opacity="0.10" stroke="#2496ED" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="562.5" cy="113" r="6" fill="#2496ED"/>
+  <text x="578.5" y="119" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Docker</text>
+  <rect x="670.3" y="92" width="106" height="42" rx="21" fill="#FCC624" fill-opacity="0.10" stroke="#FCC624" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="692.3" cy="113" r="6" fill="#FCC624"/>
+  <text x="708.3" y="119" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Linux</text>
+  <rect x="789.8" y="92" width="85" height="42" rx="21" fill="#F05032" fill-opacity="0.10" stroke="#F05032" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="811.8" cy="113" r="6" fill="#F05032"/>
+  <text x="827.8" y="119" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Git</text>
+  <text x="32" y="181" fill="#A2A2A9" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" text-anchor="start" >BACKEND &amp; DATA</text>
+  <rect x="32" y="144" width="1136" height="1" fill="#1D1D20"/>
+  <rect x="250" y="154" width="126" height="42" rx="21" fill="#5FA04E" fill-opacity="0.10" stroke="#5FA04E" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="272" cy="175" r="6" fill="#5FA04E"/>
+  <text x="288" y="181" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Node.js</text>
+  <rect x="390.1" y="154" width="126" height="42" rx="21" fill="#00B8A3" fill-opacity="0.10" stroke="#00B8A3" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="412.1" cy="175" r="6" fill="#00B8A3"/>
+  <text x="428.1" y="181" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >FastAPI</text>
+  <rect x="530.2" y="154" width="126" height="42" rx="21" fill="#E10098" fill-opacity="0.10" stroke="#E10098" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="552.2" cy="175" r="6" fill="#E10098"/>
+  <text x="568.2" y="181" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >GraphQL</text>
+  <rect x="670.3000000000001" y="154" width="157" height="42" rx="21" fill="#6C8CFF" fill-opacity="0.10" stroke="#6C8CFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="692.3000000000001" cy="175" r="6" fill="#6C8CFF"/>
+  <text x="708.3000000000001" y="181" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >PostgreSQL</text>
+  <rect x="841.3000000000001" y="154" width="126" height="42" rx="21" fill="#47A248" fill-opacity="0.10" stroke="#47A248" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="863.3000000000001" cy="175" r="6" fill="#47A248"/>
+  <text x="879.3000000000001" y="181" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >MongoDB</text>
+  <text x="32" y="243" fill="#A2A2A9" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" text-anchor="start" >AI ENGINEERING</text>
+  <rect x="32" y="206" width="1136" height="1" fill="#1D1D20"/>
+  <rect x="250" y="216" width="198" height="42" rx="21" fill="#F4F4F5" fill-opacity="0.10" stroke="#F4F4F5" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="272" cy="237" r="6" fill="#F4F4F5"/>
+  <text x="288" y="243" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >GitHub Copilot</text>
+  <rect x="462.20000000000005" y="216" width="136" height="42" rx="21" fill="#D3FF33" fill-opacity="0.10" stroke="#D3FF33" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="484.20000000000005" cy="237" r="6" fill="#D3FF33"/>
+  <text x="500.20000000000005" y="243" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Spec Kit</text>
+  <rect x="612.6" y="216" width="85" height="42" rx="21" fill="#F59E0B" fill-opacity="0.10" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="634.6" cy="237" r="6" fill="#F59E0B"/>
+  <text x="650.6" y="243" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >MCP</text>
+  <rect x="711.5" y="216" width="229" height="42" rx="21" fill="#0EA5E9" fill-opacity="0.10" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="733.5" cy="237" r="6" fill="#0EA5E9"/>
+  <text x="749.5" y="243" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >Microsoft Foundry</text>
+  <rect x="954.6" y="216" width="147" height="42" rx="21" fill="#8B5CF6" fill-opacity="0.10" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="976.6" cy="237" r="6" fill="#8B5CF6"/>
+  <text x="992.6" y="243" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="start" >AI agents</text>
+</svg>

@@ -1,32 +1,90 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Albert Tanure
-======================================================================================================================================
-
-Cross Solutions Architect at Microsoft
---------------------------------------
-
-At Microsoft, my focus as a Cross Solutions Architect is on empowering teams to leverage cloud technologies for innovation and efficiency. With my proficiency in DevOps practices, I contribute to creating robust solutions that enhance our client's digital transformation journey.
-
-As a mentor, I extend my commitment to growth by guiding future tech leaders. Sharing knowledge on cloud architecture and DevOps, and fostering a culture of continuous learning, reflects our collective mission for technological empowerment. In collaboration with peers, we strive to deliver value and foster an environment where innovation thrives.
-
-* 🌍  I'm based in Netherlands
-* 🖥️  See my portfolio at [my website](http://tanure.io)
-* ✉️  You can contact me at [https://www.linkedin.com/in/albert-tanure](mailto:https://www.linkedin.com/in/albert-tanure)
-* 🧠  I'm currently learning Spec-Driven Development, Agentic AI
-* 👥  I'm looking to collaborate on https://www.codefc.tech
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" alt="PHP" title="PHP" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" alt="Go" title="Go" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" alt="JQuery" title="JQuery" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" alt="Webpack" title="Webpack" width="36" height="36" /></a><a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" alt="Vue" title="Vue" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" alt="GraphQL" title="GraphQL" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://portal.azure.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" alt="Microsoft Azure" title="Microsoft Azure" width="36" height="36" /></a><a href="https://wordpress.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wordpress-colored.svg" alt="Wordpress" title="Wordpress" width="36" height="36" /></a><a href="https://wix.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/wix-colored.svg" alt="Wix" title="Wix" width="36" height="36" /></a><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" alt="Raspberry Pi" title="Raspberry Pi" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a><a href="https://fedoraproject.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fedora-colored.svg" alt="Fedora" title="Fedora" width="36" height="36" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" title=".NET" width="36" height="36" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" alt="Flutter" title="Flutter" width="36" height="36" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" alt="Amazon Web Services" title="Amazon Web Services" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a><a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36" /></a>
+<p align="center">
+  <a href="https://tanure.io">
+    <img src="./assets/banner.svg" width="100%" alt="Albert Tanure. Engineering scalable futures with Cloud Native and AI. Senior Cloud Solutions Architect at Microsoft, 7x Microsoft MVP, Docker Captain, author and mentor." />
+  </a>
 </p>
 
-### Socials
+<p align="center">
+  <a href="https://calendly.com/albert-tanure"><img src="./assets/btn-call.svg" height="34" alt="Book a strategy call" /></a>
+  <a href="https://tanure.io"><img src="./assets/btn-website.svg" height="34" alt="tanure.io" /></a>
+  <a href="https://www.linkedin.com/in/albert-tanure"><img src="./assets/btn-linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@CodeFC"><img src="./assets/btn-youtube.svg" height="34" alt="YouTube" /></a>
+  <a href="https://www.codefc.tech"><img src="./assets/btn-codefc.svg" height="34" alt="Code FC" /></a>
+  <a href="https://x.com/alberttanure"><img src="./assets/btn-x.svg" height="34" alt="X" /></a>
+</p>
 
-<p align="left"> <a href="https://www.github.com/tanure" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/albert-tanure" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.youtube.com/@CodeFC" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" alt="YouTube" title="YouTube" /> </picture> </a></p>
+<br />
 
-### Badges
+I bring 20+ years of software architecture together with the current generation of AI tooling. I help enterprises modernize legacy systems, keep cloud costs under control, and build infrastructure that stays up under load.
 
-<a href="https://certdirectory.io/profile/albert-tanure?utm_source=github&utm_medium=readme">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/albert-tanure.svg?style=card&theme=dark">
-    <img alt="Albert Tanure on CertDirectory" src="https://certdirectory.io/badge/albert-tanure.svg?style=card">
-  </picture>
-</a>
+I'm a Senior Cloud Solutions Architect at Microsoft, based in the Netherlands and working with teams across Europe, Brazil and the US. I also write books, teach through [Code FC](https://www.codefc.tech), and mentor engineers who are growing into architects and tech leads.
+
+<br />
+
+<p align="center">
+  <img src="./assets/stat-years.svg" width="24%" alt="20+ years of experience" />
+  <img src="./assets/stat-mvp.svg" width="24%" alt="7x Microsoft MVP" />
+  <img src="./assets/stat-docker.svg" width="24%" alt="Docker Captain" />
+  <img src="./assets/stat-mentored.svg" width="24%" alt="More than 1,000 professionals mentored" />
+</p>
+
+<br />
+
+<img src="./assets/section-01.svg" width="100%" alt="What I do" />
+
+<p align="center">
+  <a href="https://tanure.io"><img src="./assets/pillar-ai.svg" width="32.5%" alt="AI Migration and Strategy: from legacy code refactoring with LLMs to GenAI in production workflows." /></a>
+  <a href="https://tanure.io"><img src="./assets/pillar-cloud.svg" width="32.5%" alt="Cloud Native Excellence: high-scale architecture, Kubernetes optimization and FinOps." /></a>
+  <a href="https://tanure.io"><img src="./assets/pillar-advisory.svg" width="32.5%" alt="Tech Executive Advisory: strategic mentorship for engineering leaders and architecture reviews." /></a>
+</p>
+
+<br />
+
+<img src="./assets/section-02.svg" width="100%" alt="Technical literature" />
+
+<p align="center">
+  <a href="https://www.packtpub.com/en-nl/product/aspnet-core-9-essentials-9781835467329"><img src="./assets/book-aspnet.svg" width="32.5%" alt="ASP.NET Core 9 Essentials, published by Packt, January 2025." /></a>
+  <a href="https://www.amazon.nl/dp/B0CFDQ35R8"><img src="./assets/book-cloudnative.svg" width="32.5%" alt="Jornada Cloud Native: a roadmap for moving monoliths to distributed systems." /></a>
+  <a href="https://tanure.github.io/spec-kit-workshop/"><img src="./assets/book-sdd.svg" width="32.5%" alt="Spec Driven Development, a free e-book." /></a>
+</p>
+
+<br />
+
+<img src="./assets/section-03.svg" width="100%" alt="Current focus" />
+
+<p align="center">
+  <img src="./assets/focus-1.svg" width="49%" alt="Spec-driven development with GitHub Spec Kit and Copilot." />
+  <img src="./assets/focus-2.svg" width="49%" alt="Agentic AI in delivery: agents as working members of an engineering team." />
+  <img src="./assets/focus-3.svg" width="49%" alt="Docker and AI agents: running agent workloads in containers." />
+  <img src="./assets/focus-4.svg" width="49%" alt="LLMs in existing applications with Microsoft Foundry." />
+</p>
+
+<br />
+
+<img src="./assets/section-04.svg" width="100%" alt="Toolbox" />
+
+<p align="center">
+  <img src="./assets/toolbox.svg" width="100%" alt="Languages: C#, .NET, TypeScript, Python, Go. Cloud and platform: Azure, Kubernetes, Docker, Linux, Git. Backend and data: Node.js, FastAPI, GraphQL, PostgreSQL, MongoDB. AI engineering: GitHub Copilot, Spec Kit, MCP, Microsoft Foundry, AI agents." />
+</p>
+
+<br />
+
+<img src="./assets/section-05.svg" width="100%" alt="Certifications" />
+
+<p align="center">
+  <a href="https://certdirectory.io/profile/albert-tanure?utm_source=github&utm_medium=readme">
+    <img alt="Albert Tanure on CertDirectory" src="https://certdirectory.io/badge/albert-tanure.svg?style=card&theme=dark" />
+  </a>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://calendly.com/albert-tanure">
+    <img src="./assets/cta.svg" width="100%" alt="Ready to modernize your architecture? Schedule a 30-minute advisory call." />
+  </a>
+</p>
+
+<p align="center">
+  <sub>© 2026 Albert Tanure · <a href="https://tanure.io">tanure.io</a> · <a href="https://www.linkedin.com/in/albert-tanure">LinkedIn</a> · <a href="https://www.youtube.com/@CodeFC">YouTube</a></sub>
+</p>

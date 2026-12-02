@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Albert Tanure. Engineering scalable futures with Cloud Native and AI. Senior Cloud Solutions Architect at Microsoft, 7x Microsoft MVP, Docker Captain, author and mentor.">
+  <title>Albert Tanure. Engineering scalable futures with Cloud Native and AI. Senior Cloud Solutions Architect at Microsoft, 7x Microsoft MVP, Docker Captain, author and mentor.</title>
+  <defs>
+    <linearGradient id="tri" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3FF33"/><stop offset="0.55" stop-color="#0EA5E9"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3FF33"/><stop offset="0.5" stop-color="#0EA5E9" stop-opacity="0.6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse { animation: pulse 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .p1 { animation-delay: 1.5s; } .p2 { animation-delay: 3s; }
+    @keyframes pulse { 0%, 100% { opacity: .4; transform: scale(1); } 50% { opacity: 0; transform: scale(3); } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0; } }
+  </style>
+  <defs>
+    <radialGradient id="g1" cx="0.82" cy="0.3" r="0.45"><stop offset="0" stop-color="#D3FF33" stop-opacity="0.20"/><stop offset="1" stop-color="#D3FF33" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.95" cy="0.95" r="0.5"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3" cx="0.55" cy="1.1" r="0.5"><stop offset="0" stop-color="#0EA5E9" stop-opacity="0.22"/><stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#F4F4F5" stroke-opacity="0.05"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="440" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="440" fill="#0A0A0B"/>
+    <rect width="1200" height="440" fill="url(#grid)"/>
+    <rect width="1200" height="440" fill="url(#g2)"/>
+    <rect width="1200" height="440" fill="url(#g3)"/>
+    <rect width="1200" height="440" fill="url(#g1)"/>
+    <line x1="858" y1="128" x2="985" y2="84" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="985" y1="84" x2="1104" y2="164" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="1104" y1="164" x2="1004" y2="224" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="1004" y1="224" x2="858" y2="128" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="1004" y1="224" x2="1078" y2="318" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="1078" y1="318" x2="906" y2="326" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="906" y1="326" x2="1004" y2="224" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="1104" y1="164" x2="1078" y2="318" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="858" y1="128" x2="906" y2="326" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><line x1="985" y1="84" x2="1004" y2="224" stroke="url(#tri)" stroke-opacity="0.55" stroke-width="1.6"/><circle class="pulse p0" cx="858" cy="128" r="9" fill="#D3FF33"/><circle cx="858" cy="128" r="8" fill="#0A0A0B" stroke="#D3FF33" stroke-width="2.5"/><circle class="pulse p1" cx="985" cy="84" r="9" fill="#0EA5E9"/><circle cx="985" cy="84" r="8" fill="#0A0A0B" stroke="#0EA5E9" stroke-width="2.5"/><circle class="pulse p2" cx="1104" cy="164" r="9" fill="#8B5CF6"/><circle cx="1104" cy="164" r="8" fill="#0A0A0B" stroke="#8B5CF6" stroke-width="2.5"/><circle class="pulse p0" cx="1004" cy="224" r="9" fill="#D3FF33"/><circle cx="1004" cy="224" r="12" fill="#D3FF33" stroke="#D3FF33" stroke-width="2.5"/><circle class="pulse p1" cx="1078" cy="318" r="9" fill="#0EA5E9"/><circle cx="1078" cy="318" r="8" fill="#0A0A0B" stroke="#0EA5E9" stroke-width="2.5"/><circle class="pulse p2" cx="906" cy="326" r="9" fill="#8B5CF6"/><circle cx="906" cy="326" r="8" fill="#0A0A0B" stroke="#8B5CF6" stroke-width="2.5"/>
+    <rect x="72" y="70" width="252" height="34" rx="17" fill="#D3FF33" fill-opacity="0.08" stroke="#D3FF33" stroke-opacity="0.5"/>
+    <circle cx="92" cy="87" r="4" fill="#D3FF33"/>
+    <text x="106" y="92.5" fill="#D3FF33" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.6" text-anchor="start" >HIGH-END ENGINEERING</text>
+    <text x="68" y="196" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-2.5" text-anchor="start" >Albert Tanure</text>
+    <text x="72" y="256" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="-0.3">Engineering <tspan fill="#D3FF33" font-weight="800">scalable</tspan> futures with Cloud Native &amp; AI.</text>
+    <rect x="72" y="290" width="120" height="4" rx="2" fill="url(#tri)"/>
+    <text x="72" y="340" fill="#F4F4F5" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0" text-anchor="start" >Senior Cloud Solutions Architect at Microsoft</text>
+    <text x="72" y="376" fill="#A2A2A9" font-family="Geist, Inter, 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.4" text-anchor="start" >7× MICROSOFT MVP   ·   DOCKER CAPTAIN   ·   AUTHOR   ·   MENTOR</text>
+    <rect y="434" width="1200" height="6" fill="url(#tri)"/>
+  </g>
+</svg>
