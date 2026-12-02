@@ -24,4 +24,9 @@ As a mentor, I extend my commitment to growth by guiding future tech leaders. Sh
 
 ### Badges
 
-<a href="https://github.com/tanure" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanure&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<a href="https://certdirectory.io/profile/albert-tanure?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/albert-tanure.svg?style=card&theme=dark">
+    <img alt="Albert Tanure on CertDirectory" src="https://certdirectory.io/badge/albert-tanure.svg?style=card">
+  </picture>
+</a>
